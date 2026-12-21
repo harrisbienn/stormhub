@@ -33,7 +33,7 @@ dependencies = [
     "s3fs==2026.6.0",
     "zarr==2.18.3",
     "dask==2025.1.0",
-    "numcodecs==0.13.1",
+    "numcodecs==0.15.2",
     "scipy==1.15.2",
     "dataretrieval==1.0.11",
     "stac-geoparquet==0.7.0",
